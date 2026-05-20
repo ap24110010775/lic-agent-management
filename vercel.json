@@ -1,5 +1,4 @@
-{
-  "rewrites": [
+{  "outputDirectory": "frontend/dist",  "rewrites": [
     { "source": "/(.*)", "destination": "/" }
   ]
 }
